@@ -67,3 +67,18 @@ Disadvantages of Trunk Based Development
 * Non-experienced developers might find this approach daunting as they are directly interacting with the shared trunk (master)
 * Improperly managed feature flags can lead to issues
 * Shifting from more traditional methods such as Git Flow can be difficult
+
+# references / resources:
+* https://launchdarkly.com/blog/git-branching-strategies-vs-trunk-based-development/
+* https://www.jetbrains.com/teamcity/ci-cd-guide/concepts/branching-strategy/
+* https://www.engati.com/blog/git-branching-strategies
+* https://medium.com/@selvamraju007/git-branching-strategies-a6eafe4541ae
+* https://learn.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance?view=azure-devops
+* https://blog.mergify.com/the-best-git-branching-strategies/
+* https://medium.com/@anshita.bhasin/different-branching-strategies-a4988b24b9b5
+* https://www.perforce.com/blog/vcs/best-branching-strategies-high-velocity-development
+* https://medium.com/@sreekanth.thummala/choosing-the-right-git-branching-strategy-a-comparative-analysis-f5e635443423
+* https://www.abtasty.com/blog/git-branching-strategies/
+* https://www.atlassian.com/agile/software-development/branching
+* https://www.bmc.com/blogs/devops-branching-strategies/
+* https://www.abtasty.com/blog/git-branching-strategies/
