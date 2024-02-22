@@ -18,19 +18,17 @@ A good branching strategy should have the following characteristics:
 * Efficiently integrates with all DevOps practices and tools such as different version control systems
 * Offers the ability to enable GitOps (if you require it)
 
+## What are Branches in Git
 In Git, a branch is essentially a reference or a pointer to the latest commit in a given context; it’s not a container for commits! As you create new commits in the new branch, Git creates new pointers to track the changes. Git branches, then, can be seen as a pointer to a snapshot of your changes.
--> meaning that branches after merging back to upstream master are "gone", only commits persist
 
-### GitFlow is what most RD project utilise, however for a single-dev project this is really overkill.
-->GitHub Flow is what I have in mind, certainly before this research.
-https://docs.github.com/en/get-started/using-github/github-flow
+`-> meaning that branches after merging back to upstream master are "gone", only commits persist`
 
-GitLab Flow is interesting, but it's aimed for many environment setups, not something I'm looking for.
-Trunk-based development sounds appealing, as it's really straigh-forward and CI/CD friendly, however I still want to have PRs in the repo for CI test runs and for issue tracking, etc. It would also promote feature-flagging, which I'm not interested in in this project.
+## Strategies
 
 ### Task Branching
 At Atlassian, we focus on a branch-per-task workflow. Every organization has a natural way to break down work in individual tasks inside of an issue tracker, like Jira Software. Issues then becomes the team's central point of contact for that piece of work. Task branching, also known as issue branching, directly connects those issues with the source code. Each issue is implemented on its own branch with the issue key included in the branch name. It’s easy to see which code implements which issue: just look for the issue key in the branch name. With that level of transparency, it's easier to apply specific changes to main or any longer running legacy release branch.
--> this is cool if we use JIRA, but I won't issues will be embedded (I hope) in the PRs and stay in the logs that way. Also branches "disappear" after merging, making us loose context this way?!
+
+`-> this is cool if we use JIRA, but I won't issues will be embedded (I hope) in the PRs and stay in the logs that way. Also branches "disappear" after merging, making us loose context this way?!`
 
 ### GitHub Flow
 As the name suggests, this strategy was introduced by GitHub, aiming to provide a simple and lightweight approach to manage the development. It adheres to the following guidelines when managing the source control with a single primary branch.
@@ -67,6 +65,20 @@ Disadvantages of Trunk Based Development
 * Non-experienced developers might find this approach daunting as they are directly interacting with the shared trunk (master)
 * Improperly managed feature flags can lead to issues
 * Shifting from more traditional methods such as Git Flow can be difficult
+
+
+# research outcomes
+
+* -> GitFlow is what most RD project utilise, however for a single-dev project this is really overkill.
+* -> GitLab Flow is interesting, but it's aimed for many environment setups, not something I'm looking for.
+* -> Trunk-based development sounds appealing, as it's really straight-forward and CI/CD friendly, however I still want to have PRs in the repo for CI test runs and for issue tracking, etc. It also promote feature-flagging, which I'm not interested in in this project.
+* -> GitHub Flow is what I have in mind, certainly before this research.
+https://docs.github.com/en/get-started/using-github/github-flow
+
+## decision
+
+I'll run the project with a GitHub/Trunk-based hybrid, where every session (month) will have it's temporary branch, which when done, gets merged into `master`.
+Master will have branch-protection on, and will auto-merge once the CI checks pass on the PR.
 
 # references / resources:
 * https://launchdarkly.com/blog/git-branching-strategies-vs-trunk-based-development/
