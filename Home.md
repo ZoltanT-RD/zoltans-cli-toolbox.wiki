@@ -16,13 +16,12 @@ a project to house all my custom tooling projects
 
 
 # Problem Statement
-
-Describe the problem and its impact. Include the hypothesis that's driving your work ("We think X will do Y, and we'll know we've succeeded if Z").  
+ 
 Currently all my tooling are housed in projects they mostly belong to, however this way maintaining them causes a big overhead, so often are neglected.
 
 By brining the tools to a well-built and automated CD/CI mono-repo, I’m hoping working on and utilising these scripts becomes easier.
 
-I’m also hoping to use this to learn about mono-repo structures, CD/CI (tests, builds, auto -changelogs, -release and -package building), and npm, including publishing packages.
+I'm also hoping to use this to learn about mono-repo structures, CD/CI (tests, builds, auto -changelogs, -release and -package building), and npm, including publishing packages.
 
 # Scope
 
