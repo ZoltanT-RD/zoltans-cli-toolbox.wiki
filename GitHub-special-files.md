@@ -18,26 +18,23 @@ https://github.com/ZoltanT-RD/zoltans-cli-toolbox/issues/12
 ## [SUPPORT](https://github.com/joelparkerhenderson/github-special-files-and-paths?tab=readme-ov-file#support)
 This file explains how a reader can get help with the repository and project. 
 
-#### status ❌
-not implemented yet
+#### status ✅
 https://github.com/ZoltanT-RD/zoltans-cli-toolbox/issues/24
 
 ## [AUTHORS](https://github.com/joelparkerhenderson/github-special-files-and-paths?tab=readme-ov-file#authors)
 This file lists people who are significant authors of the project, such as the people who are legally related to the work.
 
-#### status ❌
-not implemented yet
+#### status ✅
 https://github.com/ZoltanT-RD/zoltans-cli-toolbox/issues/25
 
 ## [CODEOWNERS](https://github.com/joelparkerhenderson/github-special-files-and-paths?tab=readme-ov-file#codeowners)
 This file defines individuals or teams that are responsible for code in a repository.
 Code owners are automatically requested for review when someone opens a pull request that modifies code that they own. When someone with admin or owner permissions has enabled required reviews, they also can optionally require approval from a code owner before the author can merge a pull request in the repository.
 
-#### status ❌
-not implemented yet
+#### status ✅
 https://github.com/ZoltanT-RD/zoltans-cli-toolbox/issues/27
 
-## sources
+## sources/references 
 
 * https://github.com/joelparkerhenderson/github-special-files-and-paths
 * https://lukastrumm.com/notes/github-special-files/
