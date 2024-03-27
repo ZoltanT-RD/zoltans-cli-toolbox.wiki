@@ -9,10 +9,15 @@ You can create a release to package software, along with release notes and links
 * GitHub can be configured to automatically create releaseNotes! [see here](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
 
 # GitHub Packages
+GitHub Packages is a platform for hosting and managing packages, including containers and other dependencies. GitHub Packages combines your source code and packages in one place to provide integrated permissions management and billing, so you can centralize your software development on GitHub.
 
+GitHub Packages offers different package registries for commonly used package managers, such as **npm**, RubyGems, Apache Maven, Gradle, Docker, and NuGet. 
 
+You can configure npm to publish packages to GitHub Packages and to use packages stored on GitHub Packages as dependencies in an npm project. [see](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)
 
+You can configure a workflow in GitHub Actions to automatically publish or install a package from GitHub Packages.  [see](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions)
 
+[also](https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages)
 
 
 ### resources
