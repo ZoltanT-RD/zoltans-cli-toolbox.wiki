@@ -16,7 +16,6 @@ GitHub Packages offers different package registries for commonly used package ma
 You can configure npm to publish packages to GitHub Packages and to use packages stored on GitHub Packages as dependencies in an npm project. [see](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)
 
 You can configure a workflow in GitHub Actions to automatically publish or install a package from GitHub Packages.  [see](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions)
-
 [also](https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages)
 
 
